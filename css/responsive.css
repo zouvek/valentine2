@@ -1,0 +1,24 @@
+@media (min-width: 768px) {
+
+  .newspaper {
+    max-width: 900px;
+  }
+
+  .content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .text-block {
+    grid-column: 1 / 2;
+  }
+
+  .image-block {
+    grid-column: 2 / 3;
+  }
+
+  .headline h1 {
+    font-size: 3.5rem;
+  }
+}

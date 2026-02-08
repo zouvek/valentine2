@@ -1,0 +1,165 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BASE */
+body {
+  font-family: 'Playfair Display', serif;
+  background-color: #eeeae3;
+  color: #111;
+  display: flex;
+  justify-content: center;
+}
+
+
+/* CONTAINER */
+.newspaper {
+  max-width: 420px;
+  padding: 30px 24px;
+  background: #fdfaf5;
+  box-shadow: 0 0 35px rgba(0, 0, 0, 0.12);
+}
+
+/* HEADER */
+
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: #910000;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 2px;
+}
+
+.nav-btn:hover {
+  border-bottom: 1px solid #111;
+}
+.nav-date {
+  font-style: italic;
+  opacity: 0.7;
+}
+
+
+
+
+.header {
+  text-align: center;
+  position: relative;
+}
+
+.cupid {
+  width: 40px;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.newspaper-title {
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+
+
+.date {
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+
+/* HEADLINE */
+.headline {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.headline h2 {
+  font-family: 'italic';
+  text-transform: uppercase;
+  font-size: 2.2rem;
+}
+
+.headline h1 {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+
+.text-block h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* CONTENT */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.text-block h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.text-block p {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  text-align: justify;
+  margin-bottom: 14px;
+}
+
+.text-block p:first-of-type::first-letter {
+  font-size: 3.6rem;
+  float: left;
+  line-height: 1;
+  padding-right: 8px;
+  font-weight: 700;
+}
+
+/* IMAGES */
+.image-block img {
+  width: 100%;
+  border: 1px solid #000;
+  margin: 22px 0;
+  
+}
+
+figcaption {
+  text-align: center;
+  font-style: italic;
+  margin-top: 5px;
+}
+
+.gif-block {
+  column-span: all;
+  margin: 22px 0;
+  padding: 14px 0;
+  border-top: 1px solid #111;
+  
+  text-align: center;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 30px;
+  text-align: center;
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.5rem;
+}
+
+/* HR */
+hr {
+  border: none;
+  border-top: 1px solid #000;
+  margin: 15px 0;
+}
